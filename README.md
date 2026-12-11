@@ -12,7 +12,7 @@
 | A02 — Control Flow and Lists | Completed |
 | A03 — Functions, Dictionaries & Strings | Completed |
 | A04 — Weather Analyst | Completed |
-| A05 | Completed |
+| A05 — Clean & Describe the Store | Completed |
 
 ## Repository Structure
 
