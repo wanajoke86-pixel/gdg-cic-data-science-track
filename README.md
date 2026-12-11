@@ -8,10 +8,11 @@
 
 | Assignment | Status |
 |---|---|
-| A01 — First Steps in Python | Pending |
-| A02 — Control Flow and Lists | Pending |
-| A03 — Functions, Dictionaries & Strings | Pending |
+| A01 — First Steps in Python | Completed |
+| A02 — Control Flow and Lists | Completed |
+| A03 — Functions, Dictionaries & Strings | Completed |
 | A04 — Weather Analyst | Completed |
+| A05 | Completed |
 
 ## Repository Structure
 
